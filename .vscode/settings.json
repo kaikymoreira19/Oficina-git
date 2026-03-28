@@ -1,0 +1,12 @@
+{
+    "workbench.colorCustomizations": {
+        "statusBarItem.warningBackground": "#dd1d26",
+        "statusBarItem.warningForeground": "#ffffff",
+        "statusBarItem.warningHoverBackground": "#dd1d26",
+        "statusBarItem.warningHoverForeground": "#ffffff90",
+        "statusBarItem.remoteBackground": "#dd1d26",
+        "statusBarItem.remoteForeground": "#ffffff",
+        "statusBarItem.remoteHoverBackground": "#dd1d26",
+        "statusBarItem.remoteHoverForeground": "#ffffff90"
+    }
+}
